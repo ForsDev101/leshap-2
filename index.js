@@ -943,6 +943,6 @@ process.on('uncaughtException', (err) => console.error('[UNCAUGHT EXCEPTION]', e
 // GİRİŞ
 // ============================================================
 
-const TOKEN = "MTQ3ODgyMjg4ODI3MzYwODcwNA.GLdB7k.SXz4CExtw8VFG5HzQgYKgcyC6ZIYLsTjpceXWc";
+const TOKEN = "MTQ3ODgyMjg4ODI3MzYwODcwNA.GltiwJ.S1xsKodXcBPx5CEeTxi6G9p4boXiyAm2No14Hc";
 
 client.login(TOKEN);
